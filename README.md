@@ -1,3 +1,21 @@
+# AWS Cloud Practitioner — Learning Resources
+
+A study-resource collection for CLF-C02. This repository is a learning reference, not an original cloud application or independent evidence of certification. Original author material, links and license are retained below.
+
+## Start here
+
+- [Study guide](study-guide.md)
+- [Mind map](mind-map-aws-ccp.md)
+- [Topic notes](sections)
+- [Practice questions](practice-exam)
+- [Official AWS certification overview](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+
+## Study sequence
+
+Cloud concepts → security and shared responsibility → compute and networking → storage and databases → monitoring → billing and support → practice questions.
+
+---
+
 # AWS Cloud Practitioner Study Notes (CLF-C02)
 
 - This will help you for quick revision before exam.
